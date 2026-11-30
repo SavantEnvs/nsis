@@ -1,0 +1,37 @@
+\A{license} License
+
+\H{copyright} Copyright
+
+\NsisCopyright
+
+More detailed copyright information can be found in the individual source code files.
+
+\H{licenses} Applicable licenses
+
+\b All NSIS source code, plug-ins, documentation, examples, header files and graphics, with the exception of the compression modules and where otherwise noted, are licensed under the zlib/libpng license.
+
+\b The zlib compression module for NSIS is licensed under the zlib/libpng license.
+
+\b The bzip2 compression module for NSIS is licensed under the bzip2 license.
+
+\b The lzma compression module for NSIS is licensed under the Common Public License version 1.0.
+
+\H{zlib-license} zlib/libpng license
+
+This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions:
+
+\n The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required.
+
+\n Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.
+
+\n This notice may not be removed or altered from any source distribution.
+
+\H{bzip2-license} bzip2 license
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+\n Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+\n The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentat

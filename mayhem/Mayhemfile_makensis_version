@@ -1,0 +1,9 @@
+project: savantenvs/nsis
+target: makensis-version
+
+cmds:
+  - cmd: /mayhem/mayhem/out/makensis_version @@
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/makensis-version/testsuite

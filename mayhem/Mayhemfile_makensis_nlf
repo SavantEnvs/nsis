@@ -1,0 +1,9 @@
+project: savantenvs/nsis
+target: makensis-nlf
+
+cmds:
+  - cmd: /mayhem/mayhem/out/makensis_nlf @@
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/makensis-nlf/testsuite

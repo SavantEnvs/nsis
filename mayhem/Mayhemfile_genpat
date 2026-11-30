@@ -1,0 +1,9 @@
+project: savantenvs/nsis
+target: genpat
+
+cmds:
+  - cmd: /mayhem/mayhem/out/genpat @@
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/genpat/testsuite
